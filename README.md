@@ -1,7 +1,13 @@
-# BreathRing
+# BreathRing — Knitted Respiration Belt + Breath-Controlled Game
 
-BreathRing is a breath-driven side-scrolling training game.
-An Arduino + textile breath sensor sends live signal data to a Python/Pygame game.
+Code for the sensing and game side of **“Knit, Breathe, Play: A Knitted Respiration Sensing Belt for Real-Time Biofeedback”**
+(O. F. Erzurumluoglu, **Y. Qiu**, S. Skach, A. Tuncay Atalay, O. Atalay, G. Ince, L. Cappello — E-Textiles 2026),
+a collaboration between Scuola Superiore Sant’Anna and Istanbul Technical University.
+
+A machine-knitted strain sensor in a belt measures abdominal expansion; a microcontroller streams the signal at ~10 Hz;
+Python filters and normalizes it, detects inhale / hold / exhale, and drives a side-scrolling Pygame game in real time.
+
+> 📷 *Add a GIF of the game running with the belt here — it is the first thing visitors look at.*
 
 ## Quick Start
 
