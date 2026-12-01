@@ -1,0 +1,4 @@
+# Questionnaire opened with Q on the results screen after each Challenge run.
+# Paste a Google Forms link on the first line that does not start with "#".
+# Optional placeholders filled in by the game: {participant_id} {condition} {pattern} {run_id} {session}
+# --questionnaire-url overrides this file.

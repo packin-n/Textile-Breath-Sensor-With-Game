@@ -1,4 +1,18 @@
-/.venv
-/__pycache__
-/logs
-/tools/__pycache__
+# Local Python environments and caches
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# New sessions are written here; copy finished study sessions into data/raw/
+# on purpose (see docs/DATA.md).
+logs/
+
+# Generated analysis output; rebuild with `python -m tools.reproduce`.
+reports/
+
+# Local hardware notes and ad-hoc screenshots
+ESP8266/
+Screenshot *.png

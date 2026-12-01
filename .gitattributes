@@ -1,0 +1,3 @@
+# Raw recordings are stored byte for byte (no line-ending conversion), so
+# data/raw/SHA256SUMS.txt matches on every operating system.
+data/raw/** -text

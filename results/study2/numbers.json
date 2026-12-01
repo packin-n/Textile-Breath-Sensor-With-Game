@@ -1,0 +1,593 @@
+{
+ "participants": [
+  "P002",
+  "P003",
+  "P004",
+  "P005",
+  "P006",
+  "P007"
+ ],
+ "blocks": 19,
+ "runs_analysed": 57,
+ "turns_analysed": 750,
+ "dropped": [
+  {
+   "participant": "P003",
+   "run_id": "1",
+   "pattern": "gentle",
+   "condition": "pacer",
+   "reason": "pattern incomplete (no Cue only)"
+  },
+  {
+   "participant": "P003",
+   "run_id": "2",
+   "pattern": "gentle",
+   "condition": "biofeedback",
+   "reason": "signal coverage 0.77 < 0.90"
+  },
+  {
+   "participant": "P003",
+   "run_id": "3",
+   "pattern": "gentle",
+   "condition": "biofeedback",
+   "reason": "pattern incomplete (no Cue only)"
+  },
+  {
+   "participant": "P003",
+   "run_id": "11",
+   "pattern": "gentle",
+   "condition": "biofeedback",
+   "reason": "repeat of a pattern x mode already kept"
+  },
+  {
+   "participant": "P004",
+   "run_id": "10",
+   "pattern": "gentle",
+   "condition": "biofeedback",
+   "reason": "repeat of a pattern x mode already kept"
+  },
+  {
+   "participant": "P007",
+   "run_id": "11",
+   "pattern": "abdominal",
+   "condition": "biofeedback",
+   "reason": "repeat of a pattern x mode already kept"
+  },
+  {
+   "participant": "P007",
+   "run_id": "12",
+   "pattern": "abdominal",
+   "condition": "pacer",
+   "reason": "repeat of a pattern x mode already kept"
+  },
+  {
+   "participant": "P007",
+   "run_id": "13",
+   "pattern": "abdominal",
+   "condition": "cue_only",
+   "reason": "repeat of a pattern x mode already kept"
+  }
+ ],
+ "outcome_shares": {
+  "biofeedback": {
+   "on_time": 0.755357142857143,
+   "early": 0.07797619047619048,
+   "late": 0.13214285714285715,
+   "no_turn": 0.03452380952380952
+  },
+  "pacer": {
+   "on_time": 0.5863095238095238,
+   "early": 0.04404761904761905,
+   "late": 0.18273809523809526,
+   "no_turn": 0.1869047619047619
+  },
+  "cue_only": {
+   "on_time": 0.6119047619047618,
+   "early": 0.04047619047619048,
+   "late": 0.10297619047619049,
+   "no_turn": 0.24464285714285713
+  }
+ },
+ "lag_belt_to_character_s_exploratory": {
+  "median": 0.3100000000065206,
+  "q1": -0.4779999999633291,
+  "q3": 0.5220000000331808,
+  "n": 240
+ },
+ "modes": [
+  {
+   "column": "on_time_rate",
+   "label": "Turns on time (%)",
+   "kind": "pct",
+   "biofeedback_mean": 0.7288888888888889,
+   "biofeedback_sd": 0.03474776838024868,
+   "pacer_mean": 0.5700000000000001,
+   "pacer_sd": 0.15107025591499545,
+   "cue_only_mean": 0.6277777777777778,
+   "cue_only_sd": 0.2104668532009169
+  },
+  {
+   "column": "no_turn_rate",
+   "label": "Missed turns (%)",
+   "kind": "pct",
+   "biofeedback_mean": 0.026111111111111113,
+   "biofeedback_sd": 0.025855725062711325,
+   "pacer_mean": 0.185,
+   "pacer_sd": 0.11291589790636214,
+   "cue_only_mean": 0.2111111111111111,
+   "cue_only_sd": 0.18125079821024748
+  },
+  {
+   "column": "late_rate",
+   "label": "Too late (%)",
+   "kind": "pct",
+   "biofeedback_mean": 0.1588888888888889,
+   "biofeedback_sd": 0.09181301448939377,
+   "pacer_mean": 0.19611111111111112,
+   "pacer_sd": 0.06832655792968441,
+   "cue_only_mean": 0.11555555555555556,
+   "cue_only_sd": 0.046268139585904484
+  },
+  {
+   "column": "early_rate",
+   "label": "Too early (%)",
+   "kind": "pct",
+   "biofeedback_mean": 0.08611111111111111,
+   "biofeedback_sd": 0.06617877023358495,
+   "pacer_mean": 0.04888888888888889,
+   "pacer_sd": 0.0313876597596123,
+   "cue_only_mean": 0.04555555555555556,
+   "cue_only_sd": 0.01276569477008451
+  },
+  {
+   "column": "abs_offset_median_s",
+   "label": "Median |offset| (s)",
+   "kind": "s",
+   "biofeedback_mean": 0.7139666666666666,
+   "biofeedback_sd": 0.09102984858458975,
+   "pacer_mean": 0.8005444444444444,
+   "pacer_sd": 0.2132014818237712,
+   "cue_only_mean": 0.7090388888888889,
+   "cue_only_sd": 0.1681494050165133
+  },
+  {
+   "column": "aligned_agreement",
+   "label": "Phase agreement (%)",
+   "kind": "pct",
+   "biofeedback_mean": 0.7408611111111112,
+   "biofeedback_sd": 0.03853748776143771,
+   "pacer_mean": 0.6101444444444445,
+   "pacer_sd": 0.08592405345980228,
+   "cue_only_mean": 0.6027,
+   "cue_only_sd": 0.14571825936069613
+  },
+  {
+   "column": "span_cv",
+   "label": "Depth variation (CV)",
+   "kind": "s",
+   "biofeedback_mean": 0.11649444444444444,
+   "biofeedback_sd": 0.01953322430762141,
+   "pacer_mean": 0.17554444444444445,
+   "pacer_sd": 0.04303043711744651,
+   "cue_only_mean": 0.19643333333333335,
+   "cue_only_sd": 0.09566742159980877
+  }
+ ],
+ "comparisons": [
+  {
+   "column": "on_time_rate",
+   "vs": "pacer",
+   "mean": 0.15888888888888889,
+   "lo": 0.02572409219780472,
+   "hi": 0.292053685579973,
+   "dz": 1.2523639251971226,
+   "p_perm": 0.016599170041497927,
+   "order_adjusted": 0.14723726505158768,
+   "warmup_dropped": 0.1395833333333333,
+   "favouring": "6/6",
+   "participant_diffs": [
+    0.16999999999999993,
+    0.1499999999999999,
+    0.30000000000000004,
+    0.01666666666666672,
+    0.01666666666666672,
+    0.29999999999999993
+   ],
+   "loo_min": 0.13066666666666665,
+   "loo_max": 0.1873333333333333,
+   "p_holm": 0.03319834008299585
+  },
+  {
+   "column": "on_time_rate",
+   "vs": "cue_only",
+   "mean": 0.10111111111111108,
+   "lo": -0.10742555555555568,
+   "hi": 0.30964777777777786,
+   "dz": 0.5089122524960481,
+   "p_perm": 0.14184290785460726,
+   "order_adjusted": 0.08345713560004847,
+   "warmup_dropped": 0.01249999999999996,
+   "favouring": "3/6",
+   "participant_diffs": [
+    -0.010000000000000009,
+    -0.15000000000000013,
+    0.35000000000000003,
+    -0.03333333333333344,
+    0.15000000000000002,
+    0.29999999999999993
+   ],
+   "loo_min": 0.05133333333333332,
+   "loo_max": 0.15133333333333332,
+   "p_holm": 0.14184290785460726
+  },
+  {
+   "column": "no_turn_rate",
+   "vs": "pacer",
+   "mean": -0.15888888888888889,
+   "lo": -0.2844847981021714,
+   "hi": -0.03329297967560635,
+   "dz": -1.32783614153323,
+   "p_perm": 0.01079946002699865,
+   "order_adjusted": -0.15565316972340462,
+   "warmup_dropped": -0.17291666666666664,
+   "favouring": "6/6",
+   "participant_diffs": [
+    -0.17,
+    -0.1,
+    -0.2833333333333333,
+    -0.033333333333333354,
+    -0.05,
+    -0.31666666666666665
+   ],
+   "loo_min": -0.184,
+   "loo_max": -0.12733333333333335,
+   "p_holm": 0.03239838008099595
+  },
+  {
+   "column": "no_turn_rate",
+   "vs": "cue_only",
+   "mean": -0.18499999999999997,
+   "lo": -0.38572530497755714,
+   "hi": 0.015725304977557197,
+   "dz": -0.9673776590175822,
+   "p_perm": 0.00279986000699965,
+   "order_adjusted": -0.1800973952038117,
+   "warmup_dropped": -0.13125,
+   "favouring": "4/6",
+   "participant_diffs": [
+    -0.10999999999999999,
+    0.0,
+    -0.33333333333333337,
+    0.016666666666666656,
+    -0.21666666666666665,
+    -0.4666666666666666
+   ],
+   "loo_min": -0.22533333333333333,
+   "loo_max": -0.12866666666666665,
+   "p_holm": 0.0111994400279986
+  },
+  {
+   "column": "late_rate",
+   "vs": "pacer",
+   "mean": -0.037222222222222205,
+   "lo": -0.1021289327338823,
+   "hi": 0.02768448828943789,
+   "dz": -0.6019205206302326,
+   "p_perm": 0.3875806209689516,
+   "order_adjusted": -0.020758929353443163,
+   "warmup_dropped": -0.010416666666666663,
+   "favouring": "4/6",
+   "participant_diffs": [
+    -0.04000000000000001,
+    -0.04999999999999999,
+    -0.11666666666666665,
+    0.01666666666666669,
+    -0.08333333333333333,
+    0.050000000000000044
+   ],
+   "loo_min": -0.05466666666666666,
+   "loo_max": -0.021333333333333333,
+   "p_holm": null
+  },
+  {
+   "column": "late_rate",
+   "vs": "cue_only",
+   "mean": 0.043333333333333356,
+   "lo": -0.0747959644720799,
+   "hi": 0.1614626311387466,
+   "dz": 0.3850267705434101,
+   "p_perm": 0.3095845207739613,
+   "order_adjusted": 0.06827771646784701,
+   "warmup_dropped": 0.07083333333333333,
+   "favouring": "2/6",
+   "participant_diffs": [
+    0.11,
+    0.1,
+    -0.10000000000000002,
+    2.7755575615628914e-17,
+    -0.04999999999999999,
+    0.20000000000000007
+   ],
+   "loo_min": 0.012000000000000002,
+   "loo_max": 0.07200000000000001,
+   "p_holm": null
+  },
+  {
+   "column": "early_rate",
+   "vs": "pacer",
+   "mean": 0.03722222222222222,
+   "lo": -0.02577035461117231,
+   "hi": 0.10021479905561675,
+   "dz": 0.620210871622299,
+   "p_perm": 0.06284685765711714,
+   "order_adjusted": 0.029174834025259683,
+   "warmup_dropped": 0.043750000000000004,
+   "favouring": "2/6",
+   "participant_diffs": [
+    0.04,
+    0.0,
+    0.1,
+    -1.3877787807814457e-17,
+    0.11666666666666668,
+    -0.03333333333333333
+   ],
+   "loo_min": 0.021333333333333336,
+   "loo_max": 0.05133333333333333,
+   "p_holm": null
+  },
+  {
+   "column": "early_rate",
+   "vs": "cue_only",
+   "mean": 0.04055555555555556,
+   "lo": -0.016309334632601064,
+   "hi": 0.09742044574371218,
+   "dz": 0.7485703162707444,
+   "p_perm": 0.04229788510574471,
+   "order_adjusted": 0.028362543135915335,
+   "warmup_dropped": 0.04791666666666667,
+   "favouring": "1/6",
+   "participant_diffs": [
+    0.010000000000000002,
+    0.05,
+    0.08333333333333331,
+    0.016666666666666663,
+    0.11666666666666668,
+    -0.03333333333333333
+   ],
+   "loo_min": 0.02533333333333333,
+   "loo_max": 0.05533333333333333,
+   "p_holm": null
+  },
+  {
+   "column": "abs_offset_median_s",
+   "vs": "pacer",
+   "mean": -0.0865777777777778,
+   "lo": -0.27606346448472796,
+   "hi": 0.10290790892917236,
+   "dz": -0.4795749342220767,
+   "p_perm": 0.32408379581020946,
+   "order_adjusted": -0.08222429756336881,
+   "warmup_dropped": -0.05612499999999998,
+   "favouring": "5/6",
+   "participant_diffs": [
+    -0.11380000000000012,
+    -0.09999999999999998,
+    -0.05933333333333335,
+    0.20600000000000002,
+    -0.09066666666666667,
+    -0.3616666666666667
+   ],
+   "loo_min": -0.14509333333333332,
+   "loo_max": -0.03155999999999999,
+   "p_holm": null
+  },
+  {
+   "column": "abs_offset_median_s",
+   "vs": "cue_only",
+   "mean": 0.004927777777777716,
+   "lo": -0.18711146041353646,
+   "hi": 0.1969670159690919,
+   "dz": 0.02693317740283489,
+   "p_perm": 0.9574021298935054,
+   "order_adjusted": 0.011523959920821766,
+   "warmup_dropped": 0.10587500000000001,
+   "favouring": "3/6",
+   "participant_diffs": [
+    0.10539999999999994,
+    0.16749999999999998,
+    -0.3353333333333335,
+    -0.0013333333333332975,
+    0.12266666666666659,
+    -0.029333333333333433
+   ],
+   "loo_min": -0.02758666666666667,
+   "loo_max": 0.07298000000000002,
+   "p_holm": null
+  },
+  {
+   "column": "aligned_agreement",
+   "vs": "pacer",
+   "mean": 0.13071666666666668,
+   "lo": 0.06098992005933887,
+   "hi": 0.20044341327399448,
+   "dz": 1.9676960518750528,
+   "p_perm": 0.0026998650067496625,
+   "order_adjusted": 0.1216173590309527,
+   "warmup_dropped": 0.11120833333333335,
+   "favouring": "6/6",
+   "participant_diffs": [
+    0.19380000000000003,
+    0.03850000000000009,
+    0.17599999999999993,
+    0.1266666666666666,
+    0.06366666666666665,
+    0.18566666666666676
+   ],
+   "loo_min": 0.11810000000000002,
+   "loo_max": 0.14916000000000001,
+   "p_holm": null
+  },
+  {
+   "column": "aligned_agreement",
+   "vs": "cue_only",
+   "mean": 0.13816111111111112,
+   "lo": -0.013127848349607424,
+   "hi": 0.2894500705718297,
+   "dz": 0.9585285054703441,
+   "p_perm": 0.0016999150042497876,
+   "order_adjusted": 0.12437428136002912,
+   "warmup_dropped": 0.07945833333333334,
+   "favouring": "5/6",
+   "participant_diffs": [
+    0.04280000000000006,
+    -0.06549999999999989,
+    0.28433333333333327,
+    0.09933333333333327,
+    0.15633333333333332,
+    0.3116666666666667
+   ],
+   "loo_min": 0.10346000000000002,
+   "loo_max": 0.17889333333333335,
+   "p_holm": null
+  },
+  {
+   "column": "span_cv",
+   "vs": "pacer",
+   "mean": -0.05905,
+   "lo": -0.09542002556239365,
+   "hi": -0.022679974437606346,
+   "dz": -1.7041300986600947,
+   "p_perm": 0.057697115144242785,
+   "order_adjusted": -0.053539103473645495,
+   "warmup_dropped": -0.0665,
+   "favouring": "6/6",
+   "participant_diffs": [
+    -0.08879999999999999,
+    -0.018500000000000003,
+    -0.012333333333333307,
+    -0.06700000000000002,
+    -0.08400000000000002,
+    -0.08366666666666668
+   ],
+   "loo_min": -0.06839333333333333,
+   "loo_max": -0.0531,
+   "p_holm": null
+  },
+  {
+   "column": "span_cv",
+   "vs": "cue_only",
+   "mean": -0.0799388888888889,
+   "lo": -0.18260756141831055,
+   "hi": 0.02272978364053274,
+   "dz": -0.8172343491437755,
+   "p_perm": 0.008899555022248887,
+   "order_adjusted": -0.07158904566713965,
+   "warmup_dropped": -0.09533333333333334,
+   "favouring": "4/6",
+   "participant_diffs": [
+    0.0242,
+    0.0165,
+    -0.022999999999999965,
+    -0.14666666666666667,
+    -0.1453333333333334,
+    -0.20533333333333337
+   ],
+   "loo_min": -0.10076666666666667,
+   "loo_max": -0.05486,
+   "p_holm": null
+  }
+ ],
+ "participants_table": [
+  {
+   "participant": "P002",
+   "minutes": 23.26874999999903,
+   "runs_started": 16,
+   "runs_cancelled": 1,
+   "runs_analysed": 15,
+   "patterns": "Gentle, Abdominal, Deep, Retention, Rapid",
+   "mode_orders": "PBC BPC BPC PBC PCB",
+   "fit_check": "1/2",
+   "coverage_median": 1.0,
+   "coverage_min": 0.99,
+   "span_median": 40.0,
+   "span_min": 20.5,
+   "span_max": 52.0
+  },
+  {
+   "participant": "P003",
+   "minutes": 32.466133333333225,
+   "runs_started": 11,
+   "runs_cancelled": 1,
+   "runs_analysed": 6,
+   "patterns": "Abdominal, Retention",
+   "mode_orders": "BPC BPC",
+   "fit_check": "1/2",
+   "coverage_median": 0.999,
+   "coverage_min": 0.983,
+   "span_median": 44.0,
+   "span_min": 36.0,
+   "span_max": 58.0
+  },
+  {
+   "participant": "P004",
+   "minutes": 14.567450000000342,
+   "runs_started": 10,
+   "runs_cancelled": 0,
+   "runs_analysed": 9,
+   "patterns": "Gentle, Abdominal, Retention",
+   "mode_orders": "CBP CPB CPB",
+   "fit_check": "1/1",
+   "coverage_median": 1.0,
+   "coverage_min": 0.98,
+   "span_median": 30.0,
+   "span_min": 10.5,
+   "span_max": 56.5
+  },
+  {
+   "participant": "P005",
+   "minutes": 14.402083333333334,
+   "runs_started": 10,
+   "runs_cancelled": 1,
+   "runs_analysed": 9,
+   "patterns": "Gentle, Abdominal, Retention",
+   "mode_orders": "CPB CPB CPB",
+   "fit_check": "0/1",
+   "coverage_median": 0.997,
+   "coverage_min": 0.985,
+   "span_median": 40.0,
+   "span_min": 26.0,
+   "span_max": 53.0
+  },
+  {
+   "participant": "P006",
+   "minutes": 15.471083333333565,
+   "runs_started": 9,
+   "runs_cancelled": 0,
+   "runs_analysed": 9,
+   "patterns": "Gentle, Abdominal, Retention",
+   "mode_orders": "CPB CPB CPB",
+   "fit_check": "2/2",
+   "coverage_median": 0.983,
+   "coverage_min": 0.905,
+   "span_median": 36.0,
+   "span_min": 13.0,
+   "span_max": 55.0
+  },
+  {
+   "participant": "P007",
+   "minutes": 24.788283333333673,
+   "runs_started": 13,
+   "runs_cancelled": 1,
+   "runs_analysed": 9,
+   "patterns": "Gentle, Abdominal, Retention",
+   "mode_orders": "PBC CPB BPC",
+   "fit_check": "2/2",
+   "coverage_median": 1.0,
+   "coverage_min": 0.989,
+   "span_median": 21.0,
+   "span_min": 16.5,
+   "span_max": 32.5
+  }
+ ],
+ "learning_per_run": 0.015888577959955907
+}
